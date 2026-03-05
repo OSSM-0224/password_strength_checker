@@ -1,12 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PASSJUDGE AI</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="logo">
+          <span class="material-symbols-outlined shield"> shield </span>
+          <h1>PASSJUDGE AI</h1>
+        </div>
+        <h2>Fake Password Strength Tester</h2>
+        <p class="tagline">
+          "Type your password and let our totally unreliable AI judge you."
+        </p>
+      </header>
+
+      <section class="input-section">
+        <label for="passwordInput">YOUR SECRET STRING</label>
+        <div class="input-box">
+          <input
+            type="text"
+            id="passwordInput"
+            placeholder="Enter your password..."
+          />
+          <span
+            class="material-symbols-outlined toggle-eye"
+            id="togglePassword"
+          >
+            visibility
+          </span>
+        </div>
+      </section>
+
+      <section class="buttons">
+        <button class="test-btn">
+          <span class="material-symbols-outlined"> bolt </span>
+          TEST MY PASSWORD
+        </button>
+        <button class="copy-btn">
+          <span class="material-symbols-outlined"> content_copy </span>
+          COPY
+        </button>
+        <button class="generate-btn">
+          <span class="material-symbols-outlined"> auto_fix_high </span>
+          GENERATE
+        </button>
+      </section>
+
+      <section class="result-card">
+        <p class="status-title">JUDGMENT STATUS</p>
+        <div class="status-row">
+          <h2 class="strength">ABSOLUTELY WEAK</h2>
+          <span class="percent"> 12% </span>
+        </div>
+
+        <div class="hacker-terminal" id="hackerTerminal">
+          <p id="terminalText"></p>
+        </div>
+
+        <div class="meter">
+          <div class="bar red"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+
+        <div class="roast">
+          <div class="skull">💀</div>
+          <p>
+            "This password could be hacked by a potato. My grandma's cookie
+            recipe is more secure than this."
+          </p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <hr />
+        <p class="warning">
+          WARNING: THIS TESTER IS 0% ACCURATE BUT 100% JUDGMENTAL.
+        </p>
+        <div class="links">
+          <a href="#">ABOUT</a>
+          <a href="#">PRIVACY (LOL)</a>
+          <a href="#">TOS</a>
+        </div>
+      </footer>
+    </div>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
